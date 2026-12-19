@@ -14,6 +14,12 @@ Serenify is a student mental wellness platform designed to help students underst
 - **Relaxation Resources:** A collection of wellness and mindfulness resources.
 - **Profile & Settings:** Manage personal preferences and privacy options.
 
+## Tech Stack
+Frontend:	Next.js (App Router) + React + TypeScript
+Styling & UI:	Tailwind CSS + Lucide Icons + Recharts
+PDF Reports:	jsPDF (keep) or @react-pdf/renderer
+Hosting: Netlify
+
 ## Live Demo
 
 https://serenifyy.netlify.app/
